@@ -1,0 +1,40 @@
+.service {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 14px 16px;
+    border-radius: 14px;
+
+    background: rgba(0, 0, 0, .18);
+    border: 1px solid rgba(255, 255, 255, .10);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, .20);
+}
+
+.serviceIcon {
+    width: 74px;
+    height: 64px;
+    display: grid;
+    place-items: center;
+
+    color: rgba(255, 255, 255, .92);
+    background: rgba(255, 255, 255, .06);
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, .10);
+}
+
+.serviceTitle {
+    font-weight: 900;
+    letter-spacing: .2px;
+    color: rgba(255, 255, 255, .95);
+}
+
+@media (max-width: 680px) {
+    .service {
+        padding: 12px;
+    }
+
+    .serviceIcon {
+        width: 66px;
+    }
+}
